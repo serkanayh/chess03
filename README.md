@@ -401,7 +401,8 @@ This ensures that even with imperfect OCR, the resulting PGN files are accurate 
 - **[Scripts Documentation](scripts/README.md)**: Usage guide for utility scripts
 - **[Enable Textract](ENABLE_TEXTRACT.md)**: Instructions for enabling Textract service
 - **[Troubleshooting Upload](TROUBLESHOOTING_UPLOAD.md)**: Solutions for common upload issues
-- **[Debug Lambda](DEBUG_LAMBDA.md)**: Guide for debugging Lambda function issues
+- **[Debug Lambda](DEBUG_LAMBDA.md)**: Guide fo
+- **[Process Endpoint Documentation](docs/PROCESS_ENDPOINT.md)**: Textract → Lambda → S3 OCR işleme hattının durumunu kontrol eden API endpoint'ir debugging Lambda function issues
 
 ## License
 
